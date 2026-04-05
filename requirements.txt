@@ -1,0 +1,24 @@
+# ============================================================
+# requirements.txt
+# Projet : Système de floutage des mineurs
+# Python  : 3.10+
+#
+# Installation :
+#   pip install -r requirements.txt
+# ============================================================
+
+# Traitement vidéo + détection visages + flou (Haar cascade inclus)
+opencv-python>=4.8.0
+
+# Estimation d'âge par deep learning
+# (télécharge automatiquement les modèles au 1er lancement ~200 MB)
+deepface>=0.0.93
+
+# Compatibilité Keras 3 / TensorFlow pour RetinaFace (DeepFace)
+tf-keras>=2.16.0
+
+# Export métriques CSV
+pandas>=2.0.0
+
+# Calcul matriciel (dépendance numpy indirecte mais explicite)
+numpy>=1.24.0
